@@ -1,0 +1,1 @@
+30/04/2024 - I have finished the foundation of my program. I have worked on each part that I mentioned in the SRS document. My goal for next week is to merge all the parts of my project to work as a seamless program.
