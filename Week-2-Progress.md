@@ -1,0 +1,1 @@
+10/05/2024 - I've started putting all my code together to make one big program instead of lots of small parts. since we missed a class this week and I had laptop problems during another, I couldn't get much done. But I'll work on it at home over the weekends. Next week, I'll keep connecting the small bits of code until my program comes together.
